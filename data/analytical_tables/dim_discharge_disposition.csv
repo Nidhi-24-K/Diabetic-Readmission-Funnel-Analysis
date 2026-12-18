@@ -1,0 +1,25 @@
+"discharge_disposition_id","discharge_desc","discharge_group"
+1,Discharged to home,Home
+2,Transferred to another short term hospital,Transfer - Hospital
+3,Transferred to Skilled Nursing Facility (SNF),SNF / Care Facility
+4,Transferred to Intermediate Care Facility (ICF),SNF / Care Facility
+5,Transferred to another inpatient care institution,SNF / Care Facility
+6,Discharged to home with home health service,Home Health
+7,Left Against Medical Advice (AMA),Left AMA
+8,Discharged to home under Home IV provider,Home Health
+9,Admitted as inpatient to this hospital,Other
+10,Neonate discharged for neonatal aftercare,Other
+12,Still patient / expected to return,Other
+15,Transferred to Medicare swing bed,SNF / Care Facility
+16,Transferred to another institution for outpatient,Other
+17,Transferred to this institution for outpatient,Other
+18,Unknown,Unknown
+22,Transferred to rehab facility,Rehab / Long-Term Care
+23,Transferred to long term care hospital,Rehab / Long-Term Care
+24,Transferred to Medicaid nursing facility,SNF / Care Facility
+25,Unknown,Unknown
+26,Unknown,Unknown
+27,Transferred to federal health care facility,Transfer - Hospital
+28,Transferred to psychiatric hospital,Transfer - Hospital
+29,Transferred to Critical Access Hospital,Transfer - Hospital
+30,Transferred to other health care institution,Other

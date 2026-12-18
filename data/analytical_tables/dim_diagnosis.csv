@@ -1,0 +1,717 @@
+"diag_code","diag_category"
+"10",Other
+"11",Other
+"110",Other
+"112",Other
+"114",Other
+"115",Other
+"117",Other
+"131",Other
+"133",Other
+"135",Other
+"136",Other
+"141",Neoplasms
+"142",Neoplasms
+"143",Neoplasms
+"145",Neoplasms
+"146",Neoplasms
+"147",Neoplasms
+"148",Neoplasms
+"149",Neoplasms
+"150",Neoplasms
+"151",Neoplasms
+"152",Neoplasms
+"153",Neoplasms
+"154",Neoplasms
+"155",Neoplasms
+"156",Neoplasms
+"157",Neoplasms
+"158",Neoplasms
+"160",Neoplasms
+"161",Neoplasms
+"162",Neoplasms
+"163",Neoplasms
+"164",Neoplasms
+"170",Neoplasms
+"171",Neoplasms
+"172",Neoplasms
+"173",Neoplasms
+"174",Neoplasms
+"175",Neoplasms
+"179",Neoplasms
+"180",Neoplasms
+"182",Neoplasms
+"183",Neoplasms
+"184",Neoplasms
+"185",Neoplasms
+"187",Neoplasms
+"188",Neoplasms
+"189",Neoplasms
+"191",Neoplasms
+"192",Neoplasms
+"193",Neoplasms
+"194",Neoplasms
+"195",Neoplasms
+"196",Neoplasms
+"197",Neoplasms
+"198",Neoplasms
+"199",Neoplasms
+"200",Neoplasms
+"201",Neoplasms
+"202",Neoplasms
+"203",Neoplasms
+"204",Neoplasms
+"205",Neoplasms
+"207",Neoplasms
+"208",Neoplasms
+"210",Neoplasms
+"211",Neoplasms
+"212",Neoplasms
+"214",Neoplasms
+"215",Neoplasms
+"216",Neoplasms
+"217",Neoplasms
+"218",Neoplasms
+"219",Neoplasms
+"220",Neoplasms
+"223",Neoplasms
+"225",Neoplasms
+"226",Neoplasms
+"227",Neoplasms
+"228",Neoplasms
+"229",Neoplasms
+"23",Other
+"230",Neoplasms
+"233",Neoplasms
+"235",Neoplasms
+"236",Neoplasms
+"237",Neoplasms
+"238",Neoplasms
+"239",Neoplasms
+"240",Other
+"241",Other
+"242",Other
+"244",Other
+"245",Other
+"246",Other
+"250",Diabetes
+"250.01",Diabetes
+"250.02",Diabetes
+"250.03",Diabetes
+"250.1",Diabetes
+"250.11",Diabetes
+"250.12",Diabetes
+"250.13",Diabetes
+"250.2",Diabetes
+"250.21",Diabetes
+"250.22",Diabetes
+"250.23",Diabetes
+"250.3",Diabetes
+"250.31",Diabetes
+"250.32",Diabetes
+"250.33",Diabetes
+"250.4",Diabetes
+"250.41",Diabetes
+"250.42",Diabetes
+"250.43",Diabetes
+"250.5",Diabetes
+"250.51",Diabetes
+"250.52",Diabetes
+"250.53",Diabetes
+"250.6",Diabetes
+"250.7",Diabetes
+"250.8",Diabetes
+"250.81",Diabetes
+"250.82",Diabetes
+"250.83",Diabetes
+"250.9",Diabetes
+"250.91",Diabetes
+"250.92",Diabetes
+"250.93",Diabetes
+"251",Other
+"252",Other
+"253",Other
+"255",Other
+"261",Other
+"262",Other
+"263",Other
+"266",Other
+"27",Other
+"271",Other
+"272",Other
+"273",Other
+"274",Other
+"275",Other
+"276",Other
+"277",Other
+"278",Other
+"279",Other
+"280",Other
+"281",Other
+"282",Other
+"283",Other
+"284",Other
+"285",Other
+"286",Other
+"287",Other
+"288",Other
+"289",Other
+"290",Other
+"291",Other
+"292",Other
+"293",Other
+"294",Other
+"295",Other
+"296",Other
+"297",Other
+"298",Other
+"299",Other
+"3",Other
+"300",Other
+"301",Other
+"303",Other
+"304",Other
+"305",Other
+"306",Other
+"307",Other
+"308",Other
+"309",Other
+"31",Other
+"310",Other
+"311",Other
+"312",Other
+"314",Other
+"318",Other
+"320",Other
+"322",Other
+"323",Other
+"324",Other
+"325",Other
+"327",Other
+"331",Other
+"332",Other
+"333",Other
+"334",Other
+"335",Other
+"336",Other
+"337",Other
+"338",Other
+"34",Other
+"340",Other
+"341",Other
+"342",Other
+"344",Other
+"345",Other
+"346",Other
+"347",Other
+"348",Other
+"349",Other
+"35",Other
+"350",Other
+"351",Other
+"352",Other
+"353",Other
+"354",Other
+"355",Other
+"356",Other
+"357",Other
+"358",Other
+"359",Other
+"36",Other
+"360",Other
+"361",Other
+"362",Other
+"363",Other
+"365",Other
+"366",Other
+"368",Other
+"369",Other
+"370",Other
+"372",Other
+"373",Other
+"374",Other
+"375",Other
+"376",Other
+"377",Other
+"378",Other
+"379",Other
+"38",Other
+"380",Other
+"381",Other
+"382",Other
+"383",Other
+"384",Other
+"385",Other
+"386",Other
+"388",Other
+"389",Other
+"39",Other
+"391",Circulatory
+"394",Circulatory
+"395",Circulatory
+"396",Circulatory
+"397",Circulatory
+"398",Circulatory
+"401",Circulatory
+"402",Circulatory
+"403",Circulatory
+"404",Circulatory
+"405",Circulatory
+"41",Other
+"410",Circulatory
+"411",Circulatory
+"412",Circulatory
+"413",Circulatory
+"414",Circulatory
+"415",Circulatory
+"416",Circulatory
+"417",Circulatory
+"42",Other
+"420",Circulatory
+"421",Circulatory
+"422",Circulatory
+"423",Circulatory
+"424",Circulatory
+"425",Circulatory
+"426",Circulatory
+"427",Circulatory
+"428",Circulatory
+"429",Circulatory
+"430",Circulatory
+"431",Circulatory
+"432",Circulatory
+"433",Circulatory
+"434",Circulatory
+"435",Circulatory
+"436",Circulatory
+"437",Circulatory
+"438",Circulatory
+"440",Circulatory
+"441",Circulatory
+"442",Circulatory
+"443",Circulatory
+"444",Circulatory
+"445",Circulatory
+"446",Circulatory
+"447",Circulatory
+"448",Circulatory
+"451",Circulatory
+"452",Circulatory
+"453",Circulatory
+"454",Circulatory
+"455",Circulatory
+"456",Circulatory
+"457",Circulatory
+"458",Circulatory
+"459",Circulatory
+"461",Respiratory
+"462",Respiratory
+"463",Respiratory
+"464",Respiratory
+"465",Respiratory
+"466",Respiratory
+"47",Other
+"470",Respiratory
+"471",Respiratory
+"473",Respiratory
+"474",Respiratory
+"475",Respiratory
+"477",Respiratory
+"478",Respiratory
+"48",Other
+"480",Respiratory
+"481",Respiratory
+"482",Respiratory
+"483",Respiratory
+"485",Respiratory
+"486",Respiratory
+"487",Respiratory
+"49",Other
+"490",Respiratory
+"491",Respiratory
+"492",Respiratory
+"493",Respiratory
+"494",Respiratory
+"495",Respiratory
+"496",Respiratory
+"5",Other
+"500",Respiratory
+"501",Respiratory
+"506",Respiratory
+"507",Respiratory
+"508",Respiratory
+"510",Respiratory
+"511",Respiratory
+"512",Respiratory
+"513",Respiratory
+"514",Respiratory
+"515",Respiratory
+"516",Respiratory
+"518",Respiratory
+"519",Respiratory
+"52",Other
+"521",Digestive
+"522",Digestive
+"523",Digestive
+"524",Digestive
+"526",Digestive
+"527",Digestive
+"528",Digestive
+"529",Digestive
+"53",Other
+"530",Digestive
+"531",Digestive
+"532",Digestive
+"533",Digestive
+"534",Digestive
+"535",Digestive
+"536",Digestive
+"537",Digestive
+"54",Other
+"540",Digestive
+"541",Digestive
+"542",Digestive
+"543",Digestive
+"550",Digestive
+"551",Digestive
+"552",Digestive
+"553",Digestive
+"555",Digestive
+"556",Digestive
+"557",Digestive
+"558",Digestive
+"560",Digestive
+"562",Digestive
+"564",Digestive
+"565",Digestive
+"566",Digestive
+"567",Digestive
+"568",Digestive
+"569",Digestive
+"57",Other
+"570",Digestive
+"571",Digestive
+"572",Digestive
+"573",Digestive
+"574",Digestive
+"575",Digestive
+"576",Digestive
+"577",Digestive
+"578",Digestive
+"579",Digestive
+"58",Other
+"580",Genitourinary
+"581",Genitourinary
+"582",Genitourinary
+"583",Genitourinary
+"584",Genitourinary
+"585",Genitourinary
+"586",Genitourinary
+"588",Genitourinary
+"590",Genitourinary
+"591",Genitourinary
+"592",Genitourinary
+"593",Genitourinary
+"594",Genitourinary
+"595",Genitourinary
+"596",Genitourinary
+"598",Genitourinary
+"599",Genitourinary
+"600",Genitourinary
+"601",Genitourinary
+"602",Genitourinary
+"603",Genitourinary
+"604",Genitourinary
+"605",Genitourinary
+"607",Genitourinary
+"608",Genitourinary
+"61",Other
+"610",Genitourinary
+"611",Genitourinary
+"614",Genitourinary
+"615",Genitourinary
+"616",Genitourinary
+"617",Genitourinary
+"618",Genitourinary
+"619",Genitourinary
+"620",Genitourinary
+"621",Genitourinary
+"622",Genitourinary
+"623",Genitourinary
+"625",Genitourinary
+"626",Genitourinary
+"627",Genitourinary
+"632",Other
+"633",Other
+"634",Other
+"637",Other
+"640",Other
+"641",Other
+"642",Other
+"643",Other
+"644",Other
+"645",Other
+"646",Other
+"647",Other
+"648",Other
+"649",Other
+"652",Other
+"653",Other
+"654",Other
+"655",Other
+"656",Other
+"657",Other
+"658",Other
+"659",Other
+"66",Other
+"660",Other
+"661",Other
+"663",Other
+"664",Other
+"665",Other
+"669",Other
+"671",Other
+"674",Other
+"680",Other
+"681",Other
+"682",Other
+"683",Other
+"684",Other
+"685",Other
+"686",Other
+"690",Other
+"691",Other
+"692",Other
+"693",Other
+"694",Other
+"695",Other
+"696",Other
+"698",Other
+"7",Other
+"70",Other
+"700",Other
+"703",Other
+"704",Other
+"705",Other
+"706",Other
+"707",Other
+"708",Other
+"709",Other
+"710",Musculoskeletal
+"711",Musculoskeletal
+"714",Musculoskeletal
+"715",Musculoskeletal
+"716",Musculoskeletal
+"717",Musculoskeletal
+"718",Musculoskeletal
+"719",Musculoskeletal
+"720",Musculoskeletal
+"721",Musculoskeletal
+"722",Musculoskeletal
+"723",Musculoskeletal
+"724",Musculoskeletal
+"725",Musculoskeletal
+"726",Musculoskeletal
+"727",Musculoskeletal
+"728",Musculoskeletal
+"729",Musculoskeletal
+"730",Musculoskeletal
+"731",Musculoskeletal
+"732",Musculoskeletal
+"733",Musculoskeletal
+"734",Musculoskeletal
+"735",Musculoskeletal
+"736",Musculoskeletal
+"737",Musculoskeletal
+"738",Musculoskeletal
+"745",Other
+"746",Other
+"747",Other
+"75",Other
+"751",Other
+"753",Other
+"756",Other
+"759",Other
+"78",Other
+"780",Other
+"781",Other
+"782",Other
+"783",Other
+"784",Other
+"785",Circulatory
+"786",Respiratory
+"787",Digestive
+"788",Genitourinary
+"789",Other
+"79",Other
+"790",Other
+"791",Other
+"792",Other
+"793",Other
+"794",Other
+"795",Other
+"796",Other
+"797",Other
+"799",Other
+"8",Other
+"800",Injury & Poisoning
+"801",Injury & Poisoning
+"802",Injury & Poisoning
+"803",Injury & Poisoning
+"805",Injury & Poisoning
+"806",Injury & Poisoning
+"807",Injury & Poisoning
+"808",Injury & Poisoning
+"810",Injury & Poisoning
+"812",Injury & Poisoning
+"813",Injury & Poisoning
+"814",Injury & Poisoning
+"815",Injury & Poisoning
+"816",Injury & Poisoning
+"817",Injury & Poisoning
+"82",Other
+"820",Injury & Poisoning
+"821",Injury & Poisoning
+"822",Injury & Poisoning
+"823",Injury & Poisoning
+"824",Injury & Poisoning
+"825",Injury & Poisoning
+"826",Injury & Poisoning
+"827",Injury & Poisoning
+"831",Injury & Poisoning
+"832",Injury & Poisoning
+"833",Injury & Poisoning
+"834",Injury & Poisoning
+"835",Injury & Poisoning
+"836",Injury & Poisoning
+"837",Injury & Poisoning
+"838",Injury & Poisoning
+"839",Injury & Poisoning
+"84",Other
+"840",Injury & Poisoning
+"842",Injury & Poisoning
+"843",Injury & Poisoning
+"844",Injury & Poisoning
+"845",Injury & Poisoning
+"846",Injury & Poisoning
+"847",Injury & Poisoning
+"848",Injury & Poisoning
+"850",Injury & Poisoning
+"851",Injury & Poisoning
+"852",Injury & Poisoning
+"853",Injury & Poisoning
+"854",Injury & Poisoning
+"860",Injury & Poisoning
+"861",Injury & Poisoning
+"862",Injury & Poisoning
+"863",Injury & Poisoning
+"864",Injury & Poisoning
+"865",Injury & Poisoning
+"866",Injury & Poisoning
+"867",Injury & Poisoning
+"868",Injury & Poisoning
+"870",Injury & Poisoning
+"871",Injury & Poisoning
+"873",Injury & Poisoning
+"875",Injury & Poisoning
+"878",Injury & Poisoning
+"879",Injury & Poisoning
+"88",Other
+"880",Injury & Poisoning
+"881",Injury & Poisoning
+"882",Injury & Poisoning
+"883",Injury & Poisoning
+"885",Injury & Poisoning
+"886",Injury & Poisoning
+"890",Injury & Poisoning
+"891",Injury & Poisoning
+"892",Injury & Poisoning
+"893",Injury & Poisoning
+"895",Injury & Poisoning
+"897",Injury & Poisoning
+"9",Other
+"903",Injury & Poisoning
+"904",Injury & Poisoning
+"906",Injury & Poisoning
+"911",Injury & Poisoning
+"913",Injury & Poisoning
+"914",Injury & Poisoning
+"915",Injury & Poisoning
+"916",Injury & Poisoning
+"917",Injury & Poisoning
+"919",Injury & Poisoning
+"920",Injury & Poisoning
+"921",Injury & Poisoning
+"922",Injury & Poisoning
+"923",Injury & Poisoning
+"924",Injury & Poisoning
+"928",Injury & Poisoning
+"933",Injury & Poisoning
+"934",Injury & Poisoning
+"935",Injury & Poisoning
+"936",Injury & Poisoning
+"939",Injury & Poisoning
+"94",Other
+"941",Injury & Poisoning
+"942",Injury & Poisoning
+"944",Injury & Poisoning
+"945",Injury & Poisoning
+"952",Injury & Poisoning
+"955",Injury & Poisoning
+"957",Injury & Poisoning
+"958",Injury & Poisoning
+"959",Injury & Poisoning
+"962",Injury & Poisoning
+"963",Injury & Poisoning
+"964",Injury & Poisoning
+"965",Injury & Poisoning
+"966",Injury & Poisoning
+"967",Injury & Poisoning
+"968",Injury & Poisoning
+"969",Injury & Poisoning
+"97",Other
+"970",Injury & Poisoning
+"971",Injury & Poisoning
+"972",Injury & Poisoning
+"973",Injury & Poisoning
+"974",Injury & Poisoning
+"975",Injury & Poisoning
+"976",Injury & Poisoning
+"977",Injury & Poisoning
+"98",Other
+"980",Injury & Poisoning
+"982",Injury & Poisoning
+"983",Injury & Poisoning
+"986",Injury & Poisoning
+"987",Injury & Poisoning
+"988",Injury & Poisoning
+"989",Injury & Poisoning
+"990",Injury & Poisoning
+"991",Injury & Poisoning
+"992",Injury & Poisoning
+"994",Injury & Poisoning
+"995",Injury & Poisoning
+"996",Injury & Poisoning
+"997",Injury & Poisoning
+"998",Injury & Poisoning
+"999",Injury & Poisoning
+E909,Other / External
+Unknown,Unknown
+V07,Other / External
+V25,Other / External
+V26,Other / External
+V43,Other / External
+V45,Other / External
+V51,Other / External
+V53,Other / External
+V54,Other / External
+V55,Other / External
+V56,Other / External
+V57,Other / External
+V58,Other / External
+V60,Other / External
+V63,Other / External
+V66,Other / External
+V67,Other / External
+V70,Other / External
+V71,Other / External
