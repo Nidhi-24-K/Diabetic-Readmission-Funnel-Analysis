@@ -1,0 +1,330 @@
+table fact_diabetic_encounters
+	lineageTag: 737429c3-e18d-468d-9b81-48a9c2be942c
+
+	column encounter_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 61e458a0-f5d1-4dc6-9a28-7ca4e3ce051f
+		summarizeBy: sum
+		sourceColumn: encounter_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column patient_nbr
+		dataType: int64
+		formatString: 0
+		lineageTag: 221b2032-033b-4052-8a42-32cd2ffbe9ed
+		summarizeBy: sum
+		sourceColumn: patient_nbr
+
+		annotation SummarizationSetBy = Automatic
+
+	column admission_type_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c1da57f-b53a-4138-a830-087b40b3dc7d
+		summarizeBy: none
+		sourceColumn: admission_type_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column discharge_disposition_id
+		dataType: int64
+		formatString: 0
+		lineageTag: e418b06a-1204-4e07-a0f6-617fb649d5e7
+		summarizeBy: none
+		sourceColumn: discharge_disposition_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column admission_source_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0e3f6552-d060-45d8-a460-c46fbd72c30b
+		summarizeBy: none
+		sourceColumn: admission_source_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column diag_code
+		dataType: string
+		lineageTag: ebc007d4-4552-4886-906d-2b2b8561a634
+		summarizeBy: none
+		sourceColumn: diag_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column race
+		dataType: string
+		lineageTag: 25d9c3a0-4fa2-4795-b44e-4fd1790126ff
+		summarizeBy: none
+		sourceColumn: race
+
+		annotation SummarizationSetBy = Automatic
+
+	column gender
+		dataType: string
+		lineageTag: c9e0b5ad-85ae-49ab-9f1c-a0f234f35e64
+		summarizeBy: none
+		sourceColumn: gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_group
+		dataType: string
+		lineageTag: 5effee3a-ef8b-48b9-84e9-ab7bcc288b01
+		summarizeBy: none
+		sourceColumn: age_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column medical_specialty
+		dataType: string
+		lineageTag: 1e8860c5-ee74-4832-9468-014e81e34099
+		summarizeBy: none
+		sourceColumn: medical_specialty
+
+		annotation SummarizationSetBy = Automatic
+
+	column a1c_result
+		dataType: string
+		lineageTag: 278799cc-c238-4836-b0dd-6f97d95ff76b
+		summarizeBy: none
+		sourceColumn: a1c_result
+
+		annotation SummarizationSetBy = Automatic
+
+	column insulin
+		dataType: string
+		lineageTag: e0e89d38-cee3-449c-abbd-a3caa198e84a
+		summarizeBy: none
+		sourceColumn: insulin
+
+		annotation SummarizationSetBy = Automatic
+
+	column med_change
+		dataType: string
+		lineageTag: 1f1864bd-de97-406c-b94b-9764e4adb543
+		summarizeBy: none
+		sourceColumn: med_change
+
+		annotation SummarizationSetBy = Automatic
+
+	column diabetes_med
+		dataType: string
+		lineageTag: c185424e-762c-4aec-830c-a96b041c4921
+		summarizeBy: none
+		sourceColumn: diabetes_med
+
+		annotation SummarizationSetBy = Automatic
+
+	column readmitted
+		dataType: string
+		lineageTag: 33d41966-037c-4561-b97b-fc5a6d55857e
+		summarizeBy: none
+		sourceColumn: readmitted
+
+		annotation SummarizationSetBy = Automatic
+
+	column time_in_hospital
+		dataType: int64
+		formatString: 0
+		lineageTag: a7819b38-4019-49a4-b646-e160ae2cd5ca
+		summarizeBy: sum
+		sourceColumn: time_in_hospital
+
+		annotation SummarizationSetBy = Automatic
+
+	column num_lab_procedures
+		dataType: int64
+		formatString: 0
+		lineageTag: 979f1420-46bd-45ec-9270-392951cc99db
+		summarizeBy: sum
+		sourceColumn: num_lab_procedures
+
+		annotation SummarizationSetBy = Automatic
+
+	column num_medications
+		dataType: int64
+		formatString: 0
+		lineageTag: b12968c7-9550-47a5-b8d9-414027784544
+		summarizeBy: sum
+		sourceColumn: num_medications
+
+		annotation SummarizationSetBy = Automatic
+
+	column number_outpatient
+		dataType: int64
+		formatString: 0
+		lineageTag: 530db38d-58e2-4be5-8f3f-c02f73b41776
+		summarizeBy: sum
+		sourceColumn: number_outpatient
+
+		annotation SummarizationSetBy = Automatic
+
+	column number_emergency
+		dataType: int64
+		formatString: 0
+		lineageTag: e227eeff-e3dd-4262-a8f2-313a227dd5a7
+		summarizeBy: sum
+		sourceColumn: number_emergency
+
+		annotation SummarizationSetBy = Automatic
+
+	column number_inpatient
+		dataType: int64
+		formatString: 0
+		lineageTag: f620d5a2-9f0f-4425-b545-b83c41d1eb2b
+		summarizeBy: sum
+		sourceColumn: number_inpatient
+
+		annotation SummarizationSetBy = Automatic
+
+	column number_diagnoses
+		dataType: int64
+		formatString: 0
+		lineageTag: 3406d65c-654d-418a-8745-c01f0616470d
+		summarizeBy: sum
+		sourceColumn: number_diagnoses
+
+		annotation SummarizationSetBy = Automatic
+
+	column los_group
+		dataType: string
+		lineageTag: 7e59e6a4-8db5-4dd2-a332-8bd015ab3a10
+		summarizeBy: none
+		sourceColumn: los_group
+		sortByColumn: 'LOS Sort'
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	column prior_inpatient_group
+		dataType: string
+		lineageTag: 5dd94f1d-42ff-40c9-a784-48ae8750c704
+		summarizeBy: none
+		sourceColumn: prior_inpatient_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_a1c_tested
+		dataType: int64
+		formatString: 0
+		lineageTag: e07bb58d-fbcd-40a5-ad65-a86271c45905
+		summarizeBy: sum
+		sourceColumn: is_a1c_tested
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_a1c_elevated
+		dataType: int64
+		formatString: 0
+		lineageTag: 2f4b2844-0708-4658-bf23-be606566aa54
+		summarizeBy: sum
+		sourceColumn: is_a1c_elevated
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_med_adjusted
+		dataType: int64
+		formatString: 0
+		lineageTag: 87923eab-5979-4205-a78e-43c070744523
+		summarizeBy: sum
+		sourceColumn: is_med_adjusted
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_readmitted_30d
+		dataType: int64
+		formatString: 0
+		lineageTag: e2d595e6-fdf3-47c9-8d1d-84a6af179992
+		summarizeBy: sum
+		sourceColumn: is_readmitted_30d
+
+		annotation SummarizationSetBy = Automatic
+
+	column avoided_readmission_30d
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a8bf30d-6fca-4051-a171-7d385399f73a
+		summarizeBy: sum
+		sourceColumn: avoided_readmission_30d
+
+		annotation SummarizationSetBy = Automatic
+
+	column stage_1_eligible
+		dataType: int64
+		formatString: 0
+		lineageTag: 1a66dd85-c42c-4d43-b34a-4edfd5cd8dc2
+		summarizeBy: sum
+		sourceColumn: stage_1_eligible
+
+		annotation SummarizationSetBy = Automatic
+
+	column stage_2_a1c_tested
+		dataType: int64
+		formatString: 0
+		lineageTag: 3be7f50e-f3c6-4d43-a385-cce093bf93f9
+		summarizeBy: sum
+		sourceColumn: stage_2_a1c_tested
+
+		annotation SummarizationSetBy = Automatic
+
+	column stage_3_elevated_a1c
+		dataType: int64
+		formatString: 0
+		lineageTag: a85285d4-eb55-4785-be2b-6b436063b112
+		summarizeBy: sum
+		sourceColumn: stage_3_elevated_a1c
+
+		annotation SummarizationSetBy = Automatic
+
+	column stage_4_med_adjusted
+		dataType: int64
+		formatString: 0
+		lineageTag: 971fe173-3cda-4afc-aa95-2f4caf5bd99c
+		summarizeBy: sum
+		sourceColumn: stage_4_med_adjusted
+
+		annotation SummarizationSetBy = Automatic
+
+	column stage_5_avoided_readmission
+		dataType: int64
+		formatString: 0
+		lineageTag: 6010ef2a-a37b-4609-b169-3cdb0eefee4c
+		summarizeBy: sum
+		sourceColumn: stage_5_avoided_readmission
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'LOS Sort' =
+			
+			SWITCH(
+			    TRUE(),
+			    fact_diabetic_encounters[time_in_hospital] <= 2, 1,
+			    fact_diabetic_encounters[time_in_hospital] <= 5, 2,
+			    fact_diabetic_encounters[time_in_hospital] <= 9, 3,
+			    4
+			)
+		formatString: 0
+		lineageTag: 41e06bc2-b65c-45ca-9d38-50ad13fec0d5
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_diabetic_encounters = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\nidhi\Downloads\fact_diabetic_encounters.xlsx"), null, true),
+				    fact_diabetic_encounters_Sheet = Source{[Item="fact_diabetic_encounters",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(fact_diabetic_encounters_Sheet, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"encounter_id", Int64.Type}, {"patient_nbr", Int64.Type}, {"admission_type_id", Int64.Type}, {"discharge_disposition_id", Int64.Type}, {"admission_source_id", Int64.Type}, {"diag_code", type text}, {"race", type text}, {"gender", type text}, {"age_group", type text}, {"medical_specialty", type text}, {"a1c_result", type text}, {"insulin", type text}, {"med_change", type text}, {"diabetes_med", type text}, {"readmitted", type text}, {"time_in_hospital", Int64.Type}, {"num_lab_procedures", Int64.Type}, {"num_medications", Int64.Type}, {"number_outpatient", Int64.Type}, {"number_emergency", Int64.Type}, {"number_inpatient", Int64.Type}, {"number_diagnoses", Int64.Type}, {"los_group", type text}, {"prior_inpatient_group", type text}, {"is_a1c_tested", Int64.Type}, {"is_a1c_elevated", Int64.Type}, {"is_med_adjusted", Int64.Type}, {"is_readmitted_30d", Int64.Type}, {"avoided_readmission_30d", Int64.Type}, {"stage_1_eligible", Int64.Type}, {"stage_2_a1c_tested", Int64.Type}, {"stage_3_elevated_a1c", Int64.Type}, {"stage_4_med_adjusted", Int64.Type}, {"stage_5_avoided_readmission", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

@@ -1,0 +1,33 @@
+table dim_admission_type
+	lineageTag: b3b3facc-29c5-4a18-9b88-064114036c63
+
+	column admission_type_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 7651ef12-eb3d-4fd0-980c-e5334a448697
+		summarizeBy: none
+		sourceColumn: admission_type_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column admission_type_desc
+		dataType: string
+		lineageTag: de65937e-aa6e-458c-b5c0-365a3f0d3cc2
+		summarizeBy: none
+		sourceColumn: admission_type_desc
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_admission_type = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\nidhi\Downloads\fact_diabetic_encounters.xlsx"), null, true),
+				    dim_admission_type_Sheet = Source{[Item="dim_admission_type",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(dim_admission_type_Sheet, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"admission_type_id", Int64.Type}, {"admission_type_desc", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

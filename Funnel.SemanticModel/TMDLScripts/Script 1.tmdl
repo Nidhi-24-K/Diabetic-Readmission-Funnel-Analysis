@@ -1,0 +1,63 @@
+createOrReplace
+
+	table _Measures
+
+		measure 'Total Encounters' = COUNTROWS(fact_diabetic_encounters)
+			formatString: #,0
+			displayFolder: 01_Core KPIs
+
+		measure 'Unique Patients' = DISTINCTCOUNT(fact_diabetic_encounters[patient_nbr])
+			formatString: #,0
+			displayFolder: 01_Core KPIs
+
+		measure 'HbA1c Test Rate %' = DIVIDE(SUM(fact_diabetic_encounters[is_a1c_tested]), [Total Encounters], 0)
+			formatString: 0.0%
+			displayFolder: 01_Core KPIs
+
+		measure 'Med Adjustment Rate %' = DIVIDE(SUM(fact_diabetic_encounters[is_med_adjusted]), [Total Encounters], 0)
+			formatString: 0.0%
+			displayFolder: 01_Core KPIs
+
+		measure '30-Day Readmissions' = SUM(fact_diabetic_encounters[is_readmitted_30d])
+			formatString: #,0
+			displayFolder: 01_Core KPIs
+
+		measure '30-Day Readmission Rate %' = DIVIDE([30-Day Readmissions], [Total Encounters], 0)
+			formatString: 0.00%
+			displayFolder: 01_Core KPIs
+
+		measure 'Stage 1 - Eligible Encounters' = SUM(fact_diabetic_encounters[stage_1_eligible])
+			formatString: #,0
+			displayFolder: 02_Funnel Stages
+
+		measure 'Stage 2 - HbA1c Tested' = SUM(fact_diabetic_encounters[stage_2_a1c_tested])
+			formatString: #,0
+			displayFolder: 02_Funnel Stages
+
+		measure 'Stage 3 - Elevated HbA1c' = SUM(fact_diabetic_encounters[stage_3_elevated_a1c])
+			formatString: #,0
+			displayFolder: 02_Funnel Stages
+
+		measure 'Stage 4 - Med Adjusted' = SUM(fact_diabetic_encounters[stage_4_med_adjusted])
+			formatString: #,0
+			displayFolder: 02_Funnel Stages
+
+		measure 'Stage 5 - Avoided 30d Readmission' = SUM(fact_diabetic_encounters[stage_5_avoided_readmission])
+			formatString: #,0
+			displayFolder: 02_Funnel Stages
+
+		measure 'Untested Readmission Rate %' = CALCULATE([30-Day Readmission Rate %], fact_diabetic_encounters[is_a1c_tested] = 0)
+			formatString: 0.00%
+			displayFolder: 03_Root Cause Drivers
+
+		measure 'Tested Readmission Rate %' = CALCULATE([30-Day Readmission Rate %], fact_diabetic_encounters[is_a1c_tested] = 1)
+			formatString: 0.00%
+			displayFolder: 03_Root Cause Drivers
+
+		measure 'Avg Length of Stay' = AVERAGE(fact_diabetic_encounters[time_in_hospital])
+			formatString: 0.0
+			displayFolder: 03_Root Cause Drivers
+
+		measure 'Avg Medications' = AVERAGE(fact_diabetic_encounters[num_medications])
+			formatString: 0.0
+			displayFolder: 03_Root Cause Drivers

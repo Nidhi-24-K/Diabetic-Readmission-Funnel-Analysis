@@ -1,0 +1,78 @@
+table _Measures
+	lineageTag: 588598b1-3a4d-4d6e-8f13-1390e9a2c953
+
+	measure 'Total Encounters' = COUNTROWS(fact_diabetic_encounters)
+		formatString: #,0
+		displayFolder: 01_Core KPIs
+		lineageTag: bccf5280-7312-4aba-958a-ed2a4cf2c3e2
+
+	measure 'Unique Patients' = DISTINCTCOUNT(fact_diabetic_encounters[patient_nbr])
+		formatString: #,0
+		displayFolder: 01_Core KPIs
+		lineageTag: 6791428e-c765-4a6b-9cb7-28d4d56f7e73
+
+	measure 'HbA1c Test Rate %' = DIVIDE(SUM(fact_diabetic_encounters[is_a1c_tested]), [Total Encounters], 0)
+		formatString: 0.0%
+		displayFolder: 01_Core KPIs
+		lineageTag: 21139309-7eba-4b1f-8fdc-0d465ee99749
+
+	measure 'Med Adjustment Rate %' = DIVIDE(SUM(fact_diabetic_encounters[is_med_adjusted]), [Total Encounters], 0)
+		formatString: 0.0%
+		displayFolder: 01_Core KPIs
+		lineageTag: 19c1387f-0fa9-44c1-acd4-7acd701607ea
+
+	measure '30-Day Readmissions' = SUM(fact_diabetic_encounters[is_readmitted_30d])
+		formatString: #,0
+		displayFolder: 01_Core KPIs
+		lineageTag: 3f1bb924-74ea-4708-a420-e29f4b735a35
+
+	measure '30-Day Readmission Rate %' = DIVIDE([30-Day Readmissions], [Total Encounters], 0)
+		formatString: 0.00%
+		displayFolder: 01_Core KPIs
+		lineageTag: 1f099a0c-319c-4350-b2a6-9280533b35ed
+
+	measure 'Stage 1 - Eligible Encounters' = SUM(fact_diabetic_encounters[stage_1_eligible])
+		formatString: #,0
+		displayFolder: 02_Funnel Stages
+		lineageTag: d111a9d2-6eaf-4db5-976f-008539934bc2
+
+	measure 'Stage 2 - HbA1c Tested' = SUM(fact_diabetic_encounters[stage_2_a1c_tested])
+		formatString: #,0
+		displayFolder: 02_Funnel Stages
+		lineageTag: 50073ba1-2dc1-4649-a17a-b61fcc7a789e
+
+	measure 'Stage 3 - Elevated HbA1c' = SUM(fact_diabetic_encounters[stage_3_elevated_a1c])
+		formatString: #,0
+		displayFolder: 02_Funnel Stages
+		lineageTag: 16c4e9c5-3b65-4f67-9973-4b105f97ce6c
+
+	measure 'Stage 4 - Med Adjusted' = SUM(fact_diabetic_encounters[stage_4_med_adjusted])
+		formatString: #,0
+		displayFolder: 02_Funnel Stages
+		lineageTag: 2395321f-4513-4319-905a-520bdda813aa
+
+	measure 'Stage 5 - Avoided 30d Readmission' = SUM(fact_diabetic_encounters[stage_5_avoided_readmission])
+		formatString: #,0
+		displayFolder: 02_Funnel Stages
+		lineageTag: ca98c8ad-4c0f-40eb-b1bf-c6f687b11734
+
+	measure 'Untested Readmission Rate %' = CALCULATE([30-Day Readmission Rate %], fact_diabetic_encounters[is_a1c_tested] = 0)
+		formatString: 0.00%
+		displayFolder: 03_Root Cause Drivers
+		lineageTag: c10d7d39-dd77-4a6b-ba80-bf39a458951e
+
+	measure 'Tested Readmission Rate %' = CALCULATE([30-Day Readmission Rate %], fact_diabetic_encounters[is_a1c_tested] = 1)
+		formatString: 0.00%
+		displayFolder: 03_Root Cause Drivers
+		lineageTag: b798165b-f970-4c75-a03a-3c23c7d8e103
+
+	measure 'Avg Length of Stay' = AVERAGE(fact_diabetic_encounters[time_in_hospital])
+		formatString: 0.0
+		displayFolder: 03_Root Cause Drivers
+		lineageTag: cbee7116-8045-42c9-8906-af0cbecf139a
+
+	measure 'Avg Medications' = AVERAGE(fact_diabetic_encounters[num_medications])
+		formatString: 0.0
+		displayFolder: 03_Root Cause Drivers
+		lineageTag: 0e41b3b4-4b4b-42e1-b12b-6fb44b301d41
+

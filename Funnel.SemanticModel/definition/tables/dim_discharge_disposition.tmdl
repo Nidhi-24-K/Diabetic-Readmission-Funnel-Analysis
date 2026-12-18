@@ -1,0 +1,41 @@
+table dim_discharge_disposition
+	lineageTag: 2f5dcafa-c4dc-4c73-9e92-1de4d7c4bc67
+
+	column discharge_disposition_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e035b88-a8f0-4caa-b2df-1829bc44944c
+		summarizeBy: none
+		sourceColumn: discharge_disposition_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column discharge_desc
+		dataType: string
+		lineageTag: ea58180a-e163-4abe-992c-2cd09b8be618
+		summarizeBy: none
+		sourceColumn: discharge_desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column discharge_group
+		dataType: string
+		lineageTag: feba8154-3384-437a-9862-3cc45c1ebae8
+		summarizeBy: none
+		sourceColumn: discharge_group
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_discharge_disposition = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\nidhi\Downloads\fact_diabetic_encounters.xlsx"), null, true),
+				    dim_discharge_disposition_Sheet = Source{[Item="dim_discharge_disposition",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(dim_discharge_disposition_Sheet, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"discharge_disposition_id", Int64.Type}, {"discharge_desc", type text}, {"discharge_group", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

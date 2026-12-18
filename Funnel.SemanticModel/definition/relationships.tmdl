@@ -1,0 +1,16 @@
+relationship AutoDetected_32f3cb1c-92ba-4130-85cb-ea726c2d8637
+	fromColumn: fact_diabetic_encounters.admission_source_id
+	toColumn: dim_admission_source.admission_source_id
+
+relationship AutoDetected_28609b13-601e-4980-b1c3-b81f60bfa0c8
+	fromColumn: fact_diabetic_encounters.admission_type_id
+	toColumn: dim_admission_type.admission_type_id
+
+relationship AutoDetected_84e13f9d-0c00-48fa-a2aa-32562de5ac52
+	fromColumn: fact_diabetic_encounters.discharge_disposition_id
+	toColumn: dim_discharge_disposition.discharge_disposition_id
+
+relationship 88824ae7-5bb1-f576-c657-325dcb4cb574
+	fromColumn: fact_diabetic_encounters.diag_code
+	toColumn: dim_diagnosis.diag_code
+

@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 50,
+            "y": -50
+          },
+          "nodeIndex": "dim_admission_source",
+          "nodeLineageTag": "bff661f1-015d-4091-a257-d85a9e3c0e7c",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 542.290071722215,
+            "y": 157.37683315159
+          },
+          "nodeIndex": "dim_admission_type",
+          "nodeLineageTag": "b3b3facc-29c5-4a18-9b88-064114036c63",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 572.29007172221509,
+            "y": 428.18336661300191
+          },
+          "nodeIndex": "dim_diagnosis",
+          "nodeLineageTag": "91c82c9d-530f-4252-b4b2-2c7c0e74407e",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 160.42383639149381,
+            "y": 478.36673322600382
+          },
+          "nodeIndex": "dim_discharge_disposition",
+          "nodeLineageTag": "2f5dcafa-c4dc-4c73-9e92-1de4d7c4bc67",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 258.08302539292708,
+            "y": 128.16950030191811
+          },
+          "nodeIndex": "fact_diabetic_encounters",
+          "nodeLineageTag": "737429c3-e18d-468d-9b81-48a9c2be942c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 4
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 50.346892102823148,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
