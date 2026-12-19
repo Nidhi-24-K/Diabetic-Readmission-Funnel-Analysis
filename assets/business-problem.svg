@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-labelledby="title desc">
+  <title id="title">The readmission prioritization problem</title>
+  <desc id="desc">Scattered encounter records on the left contain diagnoses, prior visits and discharge destinations. A magnifying lens reveals clusters of higher risk in the center. A circular return arrow around a hospital bed on the right represents 30-day readmission. The illustration is conceptual.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f0f7f4"/><stop offset="1" stop-color="#dce9ed"/></linearGradient>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fffef7"/><stop offset="1" stop-color="#e6eee9"/></linearGradient>
+    <linearGradient id="lens" x2="1" y2="1"><stop stop-color="#fafff7"/><stop offset="1" stop-color="#cee8e1"/></linearGradient>
+    <linearGradient id="rim" x2="1" y2="1"><stop stop-color="#4d9f9c"/><stop offset="1" stop-color="#1e5265"/></linearGradient>
+    <linearGradient id="risk" x2="1" y2="1"><stop stop-color="#efb46f"/><stop offset="1" stop-color="#c96c46"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#729eaa" stroke-width="1" opacity=".16"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>
+    <marker id="return" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#c6784e"/></marker>
+    <clipPath id="frame"><rect width="1100" height="480" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1100" height="480" fill="url(#bg)"/>
+    <rect width="1100" height="480" fill="url(#grid)"/>
+    <path d="M0 345q170-40 322 18t323-1 455-19v137H0Z" fill="#bfd6d6" opacity=".32"/>
+    <text x="36" y="48" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#204558">Where does readmission risk concentrate?</text>
+    <text x="37" y="72" font-family="Arial,sans-serif" font-size="14" fill="#486b78">Hospital encounter data contains several signals that quality teams need to assess together.</text>
+    <!-- Scattered encounter records -->
+    <g transform="translate(52 128) rotate(-10 88 90)">
+      <rect x="5" y="9" width="174" height="183" rx="10" fill="#547581" opacity=".25" filter="url(#shadow)"/>
+      <rect width="174" height="183" rx="10" fill="url(#paper)" stroke="#94b2b6" stroke-width="1.5"/>
+      <rect x="13" y="15" width="148" height="31" rx="5" fill="#d9e9e5"/>
+      <path d="M23 24h12v15H23zM26 21h6v5h-6z" fill="#5e9899"/>
+      <text x="43" y="35" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#285366">Diagnosis</text>
+      <g stroke="#a3bcbf" stroke-width="4" stroke-linecap="round"><path d="M18 64h91m-91 13h133m-133 13h111m-111 13h76"/></g>
+      <rect x="18" y="122" width="51" height="39" rx="5" fill="#a7cbc3"/>
+      <path d="M81 131h68m-68 12h54m-54 12h62" stroke="#a3bcbf" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(154 211) rotate(8 91 85)">
+      <rect x="5" y="8" width="180" height="162" rx="10" fill="#547581" opacity=".25" filter="url(#shadow)"/>
+      <rect width="180" height="162" rx="10" fill="url(#paper)" stroke="#94b2b6" stroke-width="1.5"/>
+      <rect x="13" y="13" width="154" height="31" rx="5" fill="#d9e9e5"/>
+      <text x="23" y="34" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#285366">Prior visits</text>
+      <path d="M22 135h137" stroke="#96b4b9" stroke-width="2"/>
+      <rect x="30" y="109" width="26" height="26" rx="3" fill="#89b7ad"/>
+      <rect x="73" y="90" width="26" height="45" rx="3" fill="#5c9b95"/>
+      <rect x="116" y="60" width="26" height="75" rx="3" fill="#d7925d"/>
+    </g>
+    <g transform="translate(42 298) rotate(-5 85 62)">
+      <rect x="4" y="7" width="173" height="117" rx="9" fill="#547581" opacity=".23" filter="url(#shadow)"/>
+      <rect width="173" height="117" rx="9" fill="url(#paper)" stroke="#94b2b6" stroke-width="1.5"/>
+      <rect x="12" y="12" width="149" height="30" rx="5" fill="#d9e9e5"/>
+      <text x="22" y="32" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#285366">Discharge</text>
+      <g stroke="#a3bcbf" stroke-width="4" stroke-linecap="round"><path d="M19 58h127m-127 13h96m-96 13h114m-114 13h65"/></g>
+    </g>
+    <!-- Small disconnected record marks -->
+    <g fill="#6d999e" opacity=".8"><circle cx="353" cy="158" r="4"/><circle cx="367" cy="171" r="3"/><circle cx="347" cy="184" r="3"/></g>
+    <path d="M336 238q26-5 46 1" fill="none" stroke="#7da5ad" stroke-width="2.5" stroke-dasharray="4 6"/>
+    <!-- Magnified risk clusters -->
+    <ellipse cx="543" cy="392" rx="150" ry="19" fill="#557d89" opacity=".18" filter="url(#shadow)"/>
+    <path d="M612 320l91 78q9 9 0 19l-8 8q-10 8-19 0l-93-80Z" fill="#254c5d"/>
+    <path d="M628 340l67 59q6 6 0 12l-5 5q-5 5-12-1l-66-58Z" fill="url(#rim)"/>
+    <circle cx="527" cy="240" r="135" fill="#527d86" opacity=".2" filter="url(#shadow)"/>
+    <circle cx="520" cy="230" r="135" fill="url(#rim)"/>
+    <circle cx="520" cy="230" r="123" fill="#b5d6d0"/>
+    <circle cx="520" cy="230" r="117" fill="url(#lens)"/>
+    <g transform="translate(431 155)">
+      <text x="89" y="0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#265365">Risk by cohort</text>
+      <g transform="translate(0 15)">
+        <rect width="52" height="45" rx="6" fill="#9fc8bb"/>
+        <rect x="60" width="52" height="45" rx="6" fill="#79b2a5"/>
+        <rect x="120" width="52" height="45" rx="6" fill="url(#risk)"/>
+        <rect y="53" width="52" height="45" rx="6" fill="#b1d3c6"/>
+        <rect x="60" y="53" width="52" height="45" rx="6" fill="url(#risk)"/>
+        <rect x="120" y="53" width="52" height="45" rx="6" fill="#d78a58"/>
+        <path d="M11 32h30m30 0h30m30 0h30m-150 53h30m30 0h30m30 0h30" stroke="#f6f5df" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+      </g>
+      <circle cx="48" cy="132" r="4" fill="#79b2a5"/>
+      <text x="58" y="136" font-family="Arial,sans-serif" font-size="10" fill="#426c73">Lower</text>
+      <circle cx="112" cy="132" r="4" fill="#d78a58"/>
+      <text x="122" y="136" font-family="Arial,sans-serif" font-size="10" fill="#426c73">Higher</text>
+    </g>
+    <path d="M418 190q12-47 54-70" stroke="#fff" stroke-width="5" opacity=".5" fill="none" stroke-linecap="round"/>
+    <!-- Readmission loop around an inpatient bed -->
+    <circle cx="886" cy="230" r="115" fill="#6e929c" opacity=".2" filter="url(#shadow)"/>
+    <circle cx="879" cy="221" r="109" fill="#f4f7ec" stroke="#b1cac8" stroke-width="2"/>
+    <path d="M823 149a91 91 0 1 1-30 102" fill="none" stroke="#c6784e" stroke-width="9" stroke-linecap="round" marker-end="url(#return)"/>
+    <g transform="translate(819 182)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 23v65m107-48v48M6 69h105" fill="none" stroke="#345d6c" stroke-width="7"/>
+      <path d="M9 43h22l13 17h64v10H9Z" fill="#76a9a7" stroke="#426e79" stroke-width="2"/>
+      <path d="M13 40q9-7 21 1l8 11H13Z" fill="#d3e2d6"/>
+      <path d="M44 50q21-17 42-8l19 14H44Z" fill="#a3c7bd"/>
+      <circle cx="9" cy="91" r="5" fill="#345d6c"/><circle cx="109" cy="91" r="5" fill="#345d6c"/>
+    </g>
+    <text x="879" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#345d6c">30 days</text>
+    <!-- Editorial captions -->
+    <g font-family="Arial,sans-serif" fill="#244b5d" text-anchor="middle">
+      <text x="184" y="448" font-size="16" font-weight="700">Fragmented records</text>
+      <text x="520" y="448" font-size="16" font-weight="700">Uneven cohort risk</text>
+      <text x="879" y="448" font-size="16" font-weight="700">Hospital readmission</text>
+    </g>
+  </g>
+</svg>
